@@ -92,6 +92,8 @@ Step 4 - formulating the business analysis plan
 This is where all the previous steps come together. We know what our primary business objectives are and we know the scope of what we are trying to accomplish. Now it is time to put it all together and create the actual plan for the project.
 
 
+
+
 # My Business Analysis
  --description of what was done to create BRS
 
