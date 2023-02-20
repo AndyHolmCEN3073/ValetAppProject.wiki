@@ -55,6 +55,6 @@ The website shall display earning data sorted alphabetically by location.
 ##  Requirements language criteria
 This requirement is not vague, it clearly states what the intended outcome of the requirement is. This requirement also states what is needed, the website shall display the data in a certain way. It does not state exactly how this will be done. 
 ##  Requirements attributes\
-Identification: Display-1
-Stakeholder Priority: Priority: High
-Type: Product Requirement 
+1. Identification: Display-1
+2. Stakeholder Priority: Priority: High
+3. Type: Product Requirement 
