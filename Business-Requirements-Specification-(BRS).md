@@ -23,7 +23,6 @@
 ### https://5starvalet.com/
 
 
-# Acronyms and abbreviations
 
 # 1. Introduction
 ## 1.1 Business purpose: The purpose of perusing this new application stems from a lack of the proper tools for the employees of the company. This new application will lead to a better understand and analytical breakdown of the earning potential on a location to location bases. It will serve as a way for the employee to benefit as well as the company as a whole. It will allow for a more robust understanding of where the money is flowing and allow for better pricing to the employee and a better general service being delivered to the client. It will do so through the knowledge gained through the deployment and use of the new application. 
