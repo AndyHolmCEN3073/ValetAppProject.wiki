@@ -34,12 +34,24 @@
 ## 3.2 Mission, goals, and objectives: the main objective of the system is to create a new earning tracker that could rival the applications that already exist in the space. This new app would allow for the low level and high level employee to understand their earning from the very granule level all the way up to the highest level. this would ensure there is proper pricing on the services being provided as well as proper pay for the employees working at the given location.  
 ## 3.3 Business model: The way that this objective is going to be completed is thorough the development of a mobile as well as desktop application that allows the user to complete all the functionality listed above. The website will deliver an easily readable and excessable way for the employees of the company to read the earnings data as well as extract useful insights. 
 ## 3.4 Information environment 
+### a.) project portfolio: The initial project is to be developed 
+### b.) long term system plan: 
+### c.) database configuration: 
 # 4. Business operational requirements
-## 4.1 Business processes
-## 4.2 Business operational policies and rules
-## 4.3 Business operational constraints
+## 4.1 Business processes: 
+### 1 - Elicitation of new business: In the elicitation of new business it is the job of upper management to attain new clients, before the client is obtained it is necessary for management to properly price the service being offered to the client. In the processing of determining the pricing structure it is important to know what similar clients in similar situation are being charged. this is where the product can optimize the amount being procured by the management. 
+### 2 - Providing the service to the customer: The other major process is the actual process of the service being provided to the customer. This is when the valet or parking service is being carried out. Once this is complete is when the valet can use the application to track earning and in turn feed the application more data and allow for better predictions in the future. 
+## 4.2 Business operational policies and rules: 
+### 1.0 Earning privacy: The earning metrics of the employees should not be used as just cause to move or remove the employee from a given location. 
+### 1.1 Minimum wage: The company must follow the minimum wage as stated by the State of Florida. 
+### 1.1 Minimum wage for tipped workers: If the employee is making the minimum wage for a tipped worker then it is the company's duty to pay the difference, if not earned in tips, of the minimum wage for tipped workers and the minimum wage.
+## 4.3 Business operational constraints: 
+### 1.0 The application shall not change the normal functioning of the business. 
+### 1.1 The application shall not infringe upon the employees rights to privacy, they have the right to not share data if they so please. 
 ## 4.4 Business operational modes
-## 4.5 Business operational quality
+### 1. Regular operating mode: In this mode everything is normal and the system will continue to function as it was intended.
+### 2. Emergency operating mode: In this mode the system will lock out any new entrees from being made, it will secure all the data that is currently in the database and only allow for authorized users to read their data, no editing functionality will be allowed. This mode is to be used if there is a potential physical threat or outside entity looking to fabricate date. 
+## 4.5 Business operational quality: For the application to be implemented it must pass multiple security checks to ensure that the sensitive data that is being stored within in secure within the system. The application must also pass general coding standards for a a website that is being deployed by a business. It will be tested thoroughly and will not be deployed until there is no doubt that the system is secure. 
 ## 4.6 Business structure
 # 5. Preliminary operational concept of proposed system
 ## 5.1 Preliminary operational concept 
