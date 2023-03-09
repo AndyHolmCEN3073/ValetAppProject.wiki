@@ -4,16 +4,16 @@
 
 #  Front matter
 ##  a) table of contents:
-##     1. Introduction
-##     2. References 
-##     3. Business management requirements 
-##     4. Business operational requirements
-##     5. Preliminary operational concept of proposed system
-##     6. Other preliminary life-cycle concepts 
-##     7. Project constraints
-##     8. Appendix   
+###     1. Introduction
+###     2. References 
+###     3. Business management requirements 
+###     4. Business operational requirements
+###     5. Preliminary operational concept of proposed system
+###     6. Other preliminary life-cycle concepts 
+###     7. Project constraints
+###     8. Appendix   
 ##  b) a list of figures:
-##     1. Wireframe
+###     1. Wireframe
 
 # Definitions
 
