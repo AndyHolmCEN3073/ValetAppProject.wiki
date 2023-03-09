@@ -41,7 +41,7 @@
 ## 3.2 Mission, goals, and objectives: the main objective of the system is to create a new earning tracker that could rival the applications that already exist in the space. This new app would allow for the low level and high level employee to understand their earning from the very granule level all the way up to the highest level. this would ensure there is proper pricing on the services being provided as well as proper pay for the employees working at the given location.  
 ## 3.3 Business model: The way that this objective is going to be completed is thorough the development of a mobile as well as desktop application that allows the user to complete all the functionality listed above. The website will deliver an easily readable and excessable way for the employees of the company to read the earnings data as well as extract useful insights. 
 ## 3.4 Information environment 
-### a.) project portfolio: The initial project is to be developed 
+### a.) project portfolio: 
 ### b.) long term system plan: 
 ### c.) database configuration: 
 # 4. Business operational requirements
