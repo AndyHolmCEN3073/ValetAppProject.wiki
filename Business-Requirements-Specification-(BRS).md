@@ -19,9 +19,9 @@
 
 # References
 
-## a) provide a complete list of all documents referenced elsewhere;
-## b) identify each document by title, report number (if applicable), date and publishing organization; and
-## c) specify the sources from which the references can be obtained.
+## a) Five star valet website:
+### https://5starvalet.com/
+
 
 # Acronyms and abbreviations
 
