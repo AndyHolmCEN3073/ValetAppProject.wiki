@@ -4,6 +4,11 @@
 * Software Engineer - The sole software engineer who will be developing the product is Andy Holm. 
 
 ## User Characteristics 
+* Age - The average user will be a from 20 - 30 with outliers beyond the range.
+* Education level - The average user will be highschool educated with the possibility of some college. 
+* Technical Expertise - The average user will have a basic understanding of technology but nothing beyond.
+* Disabilities - The average user will not have a disability, they will be able to opperate a phone or computer normally
+
 
 ## Elicitation Plan
 * Interviews of multiple stakeholders 
