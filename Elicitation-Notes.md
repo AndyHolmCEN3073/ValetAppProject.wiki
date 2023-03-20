@@ -11,6 +11,7 @@
 * Regulators: Many application domains, such as banking and public transport, are regulated. Software in these domains must comply with the requirements of the regulatory authorities.
 * Software engineers: These individuals have a legitimate interest in profiting from developing the software by, for example, reusing components in or from other products. If, in this scenario, a customer of a particular product has specific requirements that compromise the potential for component reuse, the software engineers must carefully weigh their own stake against those of the
 
+
 ## Identifying stakeholders
 
 * Users: To identify the users a question such as "Who will be using the product" can be asked. This can be directly related to the product itself or just in support of the product. 
@@ -26,3 +27,6 @@
 * Goals - The goals of the company are something that will generally align with the requirements of the software product.
 * Stakeholders - The needs of the stakeholders will influence the different requirements that go into the software.
 * Business rule - these are the constraints that are places by the company within the domain of business. All of the requirements must also satisfy the business rules, these rules are at the highest level and must always be met. 
+
+# Elicitation notes 
+[Notes ](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/User-Characteristics)
