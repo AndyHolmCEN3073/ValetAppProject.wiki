@@ -12,7 +12,7 @@
 
 ## Elicitation Plan
 * Interviews of multiple stakeholders 
-* *  What ways would you like to see your earnings grouped and or broken down?
+-  What ways would you like to see your earnings grouped and or broken down?
 ** Would you like to see specific earning stats based on the location and day?
 ** What is the most important feature that you would like to see in an earnings tracking application?
 ** Where does your current earnings tracking application do well? Where does it fall short?
