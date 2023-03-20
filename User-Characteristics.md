@@ -19,6 +19,7 @@
 ** Are there any specific features you would like to see in the application?
 
 * Prototype
+
 ** A basic wireframe or prototype of the website showing basic layout and functionality. It will show the basic design of the buttons and the implementation of the functionality. 
 
 * User Stories
