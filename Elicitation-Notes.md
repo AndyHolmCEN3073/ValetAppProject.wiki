@@ -28,5 +28,5 @@
 * Stakeholders - The needs of the stakeholders will influence the different requirements that go into the software.
 * Business rule - these are the constraints that are places by the company within the domain of business. All of the requirements must also satisfy the business rules, these rules are at the highest level and must always be met. 
 
-# Elicitation notes 
+# User characteristics
 [Notes ](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/User-Characteristics)
