@@ -9,7 +9,14 @@ Requirements validation is the process of ensuring the requirements accurately d
 
 * Acceptance Testing: On of the main considerations in creating requirements is that there must be a way to validate them. The end product should satisfy all of the requirements which is where acceptance testing becomes a major part of the validation process. User acceptance testing (UAT) is a one of the main ways acceptance testing is accomplished. This is done by the end users of the product and tests if the product meets their needs. 
 
+# Requirements engineering process 
+The requirements engineering process supports the process of validating behavioral requirements through the many steps that ensure the clients is getting the product that they desire. Starting with the initial elicitation ([Elicitation notes ](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/Elicitation-Notes)), it is the main objective of the elicitation team to understand what the clients wants. From this, the development team can create detailed requirements that aim to ensure that the needs of the user that were gathered through the elicitation phase are all accounted for in their own individual and precise requirements. ([Requirements ](https://github.com/orgs/AndyHolmCEN3073/projects/2)). Once the specific functional and non-functional requirements have been created it is then important to verify and validate that the requirements are achieving the desired needs and functionality of the product described in the elicitation phase. The final phase, requirements management, ensures that the product continues to reflect the desires of the stakeholders and any modifications can be made to remain aligned with them. The process as a whole is designed for the stakeholders to receive the product that they desire in a well planned an structured format. 
 
-*
+
+
+# Memo
+
+In order to ensure accuracy and satisfaction in the your product, the development team has taken many steps to deliver the product you desire. From the very beginning it was our goal to deliver the product that you had envisioned. To achieve this we began this process sitting downs with you and discussing the needs of your business and derived and plan to create a product that could fill that gap. Once we were sure that the needs of your product were being met we started to break the problem down into small pieces that played out all the specific requirements of the product. From there we met with you again and showed you some of the prototypes we had created in the form of an interactive mockup as well as A/B testing that was given to the employees to validate that we were meeting the demands of the end product. Given the feedback we received during this time is was possible for the visions that the development team has in mind as well as that of the stakeholders were aligned. Throughout the process we have been able to create a product that not only meets all the requirements and needs of the stakeholders but is an enjoyable product that adds the value to the company that you were looking for. 
+
 
 
