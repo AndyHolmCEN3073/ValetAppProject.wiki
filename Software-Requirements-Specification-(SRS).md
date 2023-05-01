@@ -51,47 +51,71 @@ They are also listed below.
 
 ## Functional Requirements
 - #1 Each user must be able to access earnings data. 
+> * Description: The user will be able to view their stored earnings data on the page.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=21309237)
 >  - [Use case.](https://github.com/orgs/AndyHolmCEN3073/discussions/17)
 - #2 The system must allow the user to sort earnings data by day of week. 
+> * Description: The earnings data the is viewed by the user must be able to be filtered into a view, accessed through a dropdown menu, that will show the data by the day of week. For example, Saturday is shown to be the best performing day and the amount earned over all Saturdays is displayed. 
+
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844223)
 
 - #3 The system must allow the user to filter earning date by location.
+> * Description: Similar to being able to sort by the day of the week, the sort by location will allow the user to see which location has been their best and worst performers. It will also display the best earned and show specifically how much was earned at that location. 
+
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844243)
 - #4 The system must prompt the user to enter a username and password.
+> * Description: There must be a login screen that has a place for the user to enter login information. 
+
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844223)
 - #5 The system must confirm the users username.
+> * Description: The system will check to ensure that the user is a registered user and has an account. If they don't, they will be prompted to enter a valid username. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844386)
 - #6 The system must confirm the users password.
+> * Description: The system will check to ensure that the user has entered a functional password (given the username). If they don't, they will be prompted to enter a valid password. 
+
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844407)
 - #7 The system must allow the user to change their password.
+> * Description: The user has successfully logged in and wishes to change their password.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844577)
 - #8 The system must lock the user out after 10 invalid password attempts.
+> * Description: If there are too many login attempts (10), the user will be locked out from the account in an effort to avoid an unwanted user from gaining access. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844677)
 - #9 The system must only allow accounts to be created by verified employees of the company.
+> * Description: This ensures that the only persons gaining access to the application will be verified employees of the company.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844747)
 - #10 The system must log the user out after 10 minutes of inactivity.
+> * Description: If the user has not done anything for 10 minutes then the system will automatically log them out, this ensures that if the user is no longer active and has left the application running that nobody else will be able to gain access.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844792)
 - #11 The system must allow the user to log how much they earned.
+> * Description: The user must be able to enter the amount of money they earned after being prompted. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844871)
 - #12 The system must allow the user to log the location they worked at.
+> * Description: The user must be able to enter the location in which they had worked. The list of locations will be entered by an authorized manager and can be selected in a drop down style by the user logging their data.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844905)
 - #13 The system must allow the user to log what day they worked.
+> * Description: The system must have a drop down menu that will have a selector that displays a calendar for the user to select the date they worked.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844931)
 - #14 The system must allow the user to log how many hours they worked.
+> * Description: The system must allow the user to enter hours in the form of floating point integers into a prompt box. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844954)
 - #15 The system must allow the user to view their overall earnings throughout their history at the company.
+> * Description: The system should show the users total earnings in the time they spent at the company.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24845010)
 ## Non-functional Requirements
-- #1 The user will be times out and logged out after 10 minutes of inactivity.
+- #1 The user will be timed out and logged out after 10 minutes of inactivity.
+> * Description: The user being timed out will ensure that nobody else will gain access the account information in the time of inactivity. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26095534)
 - #2 the user will be allowed five login attempts before being blocked from logging in.
+> * Description: BY blocking the user after 5 missed attempts it will ensure that nobody other that the user will be given the opportunity to access their data.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26095812)
 - #3 The user will be timed out for 1 hour after their login attempt limit is met.
+> * Description: This time out will ensure that if someone is trying to access the account in a hurry, the user will be notified and the attacker will have to wait one hour before trying again. In this time the user will become aware and can take preventative action. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26096113)
 - #4 The application will hold the employees earning data for 2 years after being terminated.
+> * Description: By holding the user data for 2 years this will give the company the option to allow the former employee to keep previous data if they were to come back to the company at a future date.
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26096482)
 - #5 the users temporary ID will be deleted if the user does not login within 30 days.  
+> * Description: If for some reason the new employee does not login within 30 days of the accounts creation, the account will be removed. It will then be necessary for the employee to contact a manager to get a new account. This will ensure that there are no temporary account not being used. 
  > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26096881)
 ## 3.1 Functions 
 Define the fundamental actions that have to take place in the software in accepting and processing the inputs and in processing and generating the outputs, including 
