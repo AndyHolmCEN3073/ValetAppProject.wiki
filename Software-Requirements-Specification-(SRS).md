@@ -45,8 +45,8 @@ The user will be an employee of the Five Star Valet company. The average employe
 * b) Hardware limitations: The application should run on a base level Android or IOS phone and have no issues running in places with sparse internet. This means backups are preformed and local data is held until a connection of created.  
 * c) Safety and security considerations: Given the nature of the data being stored there should be extreme importance placed on the security of the information being stored. . 
 # 2. References 
-	 
-*	Provide a complete list of all documents referenced elsewhere; 
+
+*	Reference to further User Characteristics information. [LINK](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/User-Characteristics) 
 *	Identify each document by title, report number (if applicable), date and publishing organization; 
 *	Specify the sources from which the references can be obtained. 
 *	This information may be provided by reference to an appendix or to another document. The references information should be subdivided into a 'Compliance' section, containing references to those cited documents containing requirements which are included by that citation and a ‘Guidance' section, containing reference to those cited documents containing information, but no requirements. 
