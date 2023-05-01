@@ -46,9 +46,9 @@ The user will be an employee of the Five Star Valet company. The average employe
 * c) Safety and security considerations: Given the nature of the data being stored there should be extreme importance placed on the security of the information being stored. . 
 # 2. References 
 
-*	Reference to further User Characteristics information. [LINK](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/User-Characteristics) 
-*	Identify each document by title, report number (if applicable), date and publishing organization; 
-*	Specify the sources from which the references can be obtained. 
+*	#01 Further User Characteristics information. [LINK](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/User-Characteristics) 
+*	#02 Backlog of functional/ Non-functional requirements. [LINK](https://github.com/orgs/AndyHolmCEN3073/projects/2)
+*	#03 Verification report.  
 *	This information may be provided by reference to an appendix or to another document. The references information should be subdivided into a 'Compliance' section, containing references to those cited documents containing requirements which are included by that citation and a ‘Guidance' section, containing reference to those cited documents containing information, but no requirements. 
 # 3. Requirements 
 Specify all of the software requirements to a level of detail sufficient to enable designers to design a software system to satisfy those requirements.  
