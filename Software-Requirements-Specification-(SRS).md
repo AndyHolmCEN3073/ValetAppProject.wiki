@@ -1,4 +1,9 @@
-# Software Requirements Specification
+# Identification 
+
+- Software Requirements Specification
+- Version #001 
+- Release: 05/01/23
+***
 
 # 1. Introduction 
 ## 1 1.1 Purpose 
@@ -38,26 +43,69 @@ The user will be an employee of the Five Star Valet company. The average employe
 *	#03 Validation report. [LINK](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/Validation-Report)
 *	#04 
 # 3. Requirements 
-Specify all of the software requirements to a level of detail sufficient to enable designers to design a software system to satisfy those requirements.  
-Specify all of the software requirements to a level of detail sufficient to enable testers to test that the software system satisfies those requirements. 
-At a minimum, describe every input (stimulus) into the software system, every output (response) from the software system, and all functions performed by the software system in response to an input or in support of an output. 
-The specific requirements should: 
-* a) Be stated in conformance with all the characteristics described in subclause 5.2 of this International Standard. 
-* b) Be cross-referenced to earlier documents that relate. 
-* c) Be uniquely identifiable.  
+ 
+The specific requirements can be found in the wiki section or by clicking this [link.](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1)
+
+They are also listed below.
+***
+
+## Functional Requirements
+- #1 Each user must be able to access earnings data. 
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=21309237)
+>  - [Use case.](https://github.com/orgs/AndyHolmCEN3073/discussions/17)
+- #2 The system must allow the user to sort earnings data by day of week. 
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844223)
+
+- #3 The system must allow the user to filter earning date by location.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844243)
+- #4 The system must prompt the user to enter a username and password.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844223)
+- #5 The system must confirm the users username.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844386)
+- #6 The system must confirm the users password.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844407)
+- #7 The system must allow the user to change their password.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844577)
+- #8 The system must lock the user out after 10 invalid password attempts.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844677)
+- #9 The system must only allow accounts to be created by verified employees of the company.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844747)
+- #10 The system must log the user out after 10 minutes of inactivity.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844792)
+- #11 The system must allow the user to log how much they earned.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844871)
+- #12 The system must allow the user to log the location they worked at.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844905)
+- #13 The system must allow the user to log what day they worked.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844931)
+- #14 The system must allow the user to log how many hours they worked.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24844954)
+- #15 The system must allow the user to view their overall earnings throughout their history at the company.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=24845010)
+## Non-functional Requirements
+- #1 The user will be times out and logged out after 10 minutes of inactivity.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26095534)
+- #2 the user will be allowed five login attempts before being blocked from logging in.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26095812)
+- #3 The user will be timed out for 1 hour after their login attempt limit is met.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26096113)
+- #4 The application will hold the employees earning data for 2 years after being terminated.
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26096482)
+- #5 the users temporary ID will be deleted if the user does not login within 30 days.  
+ > - [Issue](https://github.com/orgs/AndyHolmCEN3073/projects/2/views/1?pane=issue&itemId=26096881)
 ## 3.1 Functions 
 Define the fundamental actions that have to take place in the software in accepting and processing the inputs and in processing and generating the outputs, including 
-* a) Validity checks on the inputs 
-* b) Exact sequence of operations  
+* a) Validity checks on the inputs: The company will manager will be responsible for supporting an up to date list of locations that will be accesible through a drop down selection to avoid an invalid inputs when selecting a location. If a location is not yet listed and wishes to be selected, the user will have the option to chose an "other" category as a temporary hold. As for the monetary earnings, If no entry is given or a large entry is given the system will prompt the user to ensure that this is their intended value. For all inputs there will be a user validation where the user has to confirm the input they are giving. The only acceptable input in the case of money will be numbers. 
+* b) Exact sequence of operations: The user 
 * c) Responses to abnormal situations, including 
-1. ) Overflow 
-2. ) Communication facilities 
-3. ) Error handling and recovery 
-d. ) Effect of parameters 
+1. ) Overflow: If the number is too large it will not be accepted, there should not be an instance where overflow is possible. 
+2. ) Communication facilities: If there is need for communication, the user will be prompted to reach out to a manager who will reach out to a developer to help solve the problem.
+3. ) Error handling and recovery: The data will be stored in a cloud based database and therefore will never be corrupted by a possible local issue of a damaged server. Error handling will be processed by the development team. 
+* d) Effect of parameters: The acceptable parameters will be known by the user, if it is the case that they enter invalid input they will be prompted and told the expected input of the system.
 * e) Relationship of outputs to inputs, including 
-1. ) Input/output sequences 
-2. ) Formulas for input to output conversion 
-It may be appropriate to partition the functional requirements into subfunctions or subprocesses. This doeswe not imply that the software design will also be partitioned that way.  
+1. ) Input/output sequences: The inputs (earnings in the form of floating point numbers) will be stored in the form they were inserted and retrieved as such.
+2. ) Formulas for input to output conversion: There is no need for conversion, there may be need for summation depending on the filter the user decides upon. 
+
 ## 3.2 Performance requirements 
 Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. 
 Static numerical requirements may include the following: 
