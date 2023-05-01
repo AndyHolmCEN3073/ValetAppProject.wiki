@@ -41,7 +41,6 @@ This product will stand alone as an all-in-one earning tracker. It will have no 
 ### 1.3.3 User characteristics 
 The user will be an employee of the Five Star Valet company. The average employee is male between the age of 20 and 30 with some college experience. The average employee has limited technical proficiency. 
 ### 1.3.4 Limitations 
-Provide a general description of any other items that will limit the supplier's options, including 
 * a) Regulatory policies: There are many regulatory policies that come into play when storing sensitive data such as earning. 
 * b) Hardware limitations: The application should run on a base level Android or IOS phone and have no issues running in places with sparse internet. This means backups are preformed and local data is held until a connection of created.  
 * c) Safety and security considerations: Given the nature of the data being stored there should be extreme importance placed on the security of the information being stored. . 
