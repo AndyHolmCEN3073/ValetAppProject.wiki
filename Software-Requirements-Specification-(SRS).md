@@ -1,17 +1,3 @@
-The specific requirements clause of the SRS should be organized such that a consensus of the system stakeholders agrees that the organization method aids understanding of the requirements. There is no one optimal organization for all systems.  
-	Identification 
-	Title  
-	Revision notice - The title and a revision notice uniquely identify the document. Revision information may include the project name, version number of the document, date of release, approved signature, a list of subclauses that have been changed in the current version of the document, and a list of version numbers and dates of release of all previous versions of the document. 
-	Front matter 
-	Include the following front matter: 
-	A table of contents 
-	A list of figures 
-	A list of tables 
-
-
-
-
-
 
 # 1. Introduction 
 ## 1 1.1 Purpose 
