@@ -39,7 +39,7 @@ This product will stand alone as an all-in-one earning tracker. It will have no 
 * g.) Sort data: The application will allow the user to sort the data by either location, day of week, or date depending on the needs of the user.
 
 ### 1.3.3 User characteristics 
-The user will be an employee of the Five Star Valet company. The average employee is male between the age of 20 and 30 with some college experience. The average employee has limited technical proficiency. 
+The user will be an employee of the Five Star Valet company. The average employee is male between the age of 20 and 30 with some college experience. The average employee has limited technical proficiency. For more information click [here.](https://github.com/AndyHolmCEN3073/ValetAppProject/wiki/User-Characteristics)
 ### 1.3.4 Limitations 
 * a) Regulatory policies: There are many regulatory policies that come into play when storing sensitive data such as earning. 
 * b) Hardware limitations: The application should run on a base level Android or IOS phone and have no issues running in places with sparse internet. This means backups are preformed and local data is held until a connection of created.  
