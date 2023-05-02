@@ -131,51 +131,48 @@ Define the fundamental actions that have to take place in the software in accept
 2. ) Formulas for input to output conversion: There is no need for conversion, there may be need for summation depending on the filter the user decides upon. 
 
 ## 3.2 Performance requirements 
-Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. 
-Static numerical requirements may include the following: 
-* a) The number of terminals to be supported; 
-* b) The number of simultaneous users to be supported; 
-* c) Amount and type of information to be handled. 
-Static numerical requirements are sometimes identified under a separate section entitled Capacity. 
-Dynamic numerical requirements may include, for example, the numbers of transactions and tasks and the amount of data to be processed within certain time periods for both normal and peak workload conditions. 
-The performance requirements should be stated in measurable terms. 
-For example, 
-95 % of the transactions shall be processed in less than 1 second. 
-rather than, 
-An operator shall not have to wait for the transaction to complete.  
+The application as a whole will need to handle many users at the same time. The static requirements of the system are listed below. 
+## Static numerical requirements (Capacity): 
+* a) The number of terminals to be supported: 100 separate terminals should be supported at the same time to allow for user no issues with employee performance.
+* b) The number of simultaneous users to be supported: 150 users should be sustainable at a single time with limited performance issues.
+* c) Amount and type of information to be handled: The application only needs to handle novel numerical data, all other data will be entered by and employee with authorization. 
+
+## Dynamic numerical requirements
+* a) Number of users on an average day: On any given day it can be expected that 50 users will login and use the application. 
+* b) Maximum number of expected users: On the busiest days of the year it can be expected that up to 150 users will use the application in a given day. 
+ 
+## Other requirements
+* A user should not have to wait more than 1 minute to access their earnings data.
+* during times of high traffic (60+ users), the user will be limited to a 10 minute viewing window before being rotated. 
 ## 3.3 Usability Requirements 
-Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.  
-See [https://www.clarrus.com/resources/articles/software-quality-attributes/](https://www.google.com/url?q=https%3A%2F%2Fwww.clarrus.com%2Fresources%2Farticles%2Fsoftware-quality-attributes%2F&sa=D&sntz=1&usg=AOvVaw2U_KpAvbZf3royVgpe3EJC)  
+
 ## 3.4 Interface requirements 
 Define all inputs into and outputs from the software system. The description should complement the interface descriptions in 9.5.3.3.1 through 9.5.3.3.5, and should not repeat information there. 
 Each interface defined should include the following content: 
-* a) Name of item; 
-* b) Description of purpose; 
-* c) Source of input or destination of output; 
-* d) Valid range, accuracy, and/or tolerance; 
-* e) Units of measure; 
-* f) Timing; 
-* g) Relationships to other inputs/outputs; 
-* h) Screen formats/organization; 
-* i) Window formats/organization; 
-* j) Data formats; 
-* k) Command formats; 
-* l) Endmessages.  
+* a) Name of item: Smart Phone 
+* b) Description of purpose: To enter earnings data into the application.
+* c) Source of input or destination of output: The source of the input will depend on the earning on any given day.
+* d) Valid range, accuracy, and/or tolerance: The valid range of inputs include positive decimal numbers the user enters. 
+* e) Units of measure: United States Dollars (USD) 
+* f) Timing: The application will automatically update the inputs into the database. 
+* g) Relationships to other inputs/outputs: Inputs from a Smart Phone will be treated the same as from a computer.
+* h) Screen formats/organization: The user will interface with the mobile application, the screen will be oriented vertically.
+* i) Window formats/organization: The window will center itself within the scree.
+* j) Data formats: Input will be stored as floating point numbers. 
+* k) Endmessages: Once the data in entered the user will be prompted that is has been received. 
 ## 3.5 Logical database requirements 
 Specify the logical requirements for any information that is to be placed into a database, including: 
-* a) Types of information used by various functions; 
-* b) Frequency of use;  
-* c) Accessing capabilities; 
-* d) Data entities and their relationships; 
-* e) Integrity constraints; 
-* f) Data retention requirements.  
+* a) Types of information used by various functions: The. data being stored will be in the form of floating point numbers. 
+* b) Frequency of use: Every transaction will consist of either recall or entering new data.
+* c) Accessing capabilities: The application will have direct access through connection to the database.
+* d) Data entities and their relationships: The most important entities will be the user and earnings tables, their relationship will be user-earnings and will be the basis for data retrieval in the system.
+
 ## 3.6 Design constraints 
-Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.  
+The only constraints acting upon the design of the system are those put in place by the stakeholder. At the stakeholders request, the users experience and ease of use was places before design. The only design constraints are those that pertain to the functional requirements. 
 ## 3.7 Software system attributes 
-Specify the required attributes of the software product. The following is a partial list of examples: 
-* a) Reliability - Specify the factors required to establish the required reliability of the software system at time of delivery. 
-* b) Availability - Specify the factors required to guarantee a defined availability level for the entire system such as checkpoint, recovery, and restart. 
-* c) Security - Specify the requirements to protect the software from accidental or malicious access, use modification, destruction, or disclosure. Specific requirements in this area could include the need to: 
+* a) Reliability - In order to ensure reliability within the application, rigorous testing will be done and consistent results will be needed before the product is ready for the user. 
+* b) Availability - To ensure that the product is always available, the data will always be stored externally by a third party provider. If it were the case that the application was to ever be corrupted, this would mean the data itself would remain safe. The webpage would remain up so long as a secure connection was possible. 
+* c) Security - In order maintain a 
 1. ) Utilize certain cryptographic techniques; 
 2. ) Keep specific log or history data sets; 
 3. ) Assign certain functions to different modules; 
