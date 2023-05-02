@@ -194,44 +194,49 @@ In order to verify the application many things can be done. In this case, accept
 * Given the webpage will handle earnings data, when there is an input. Then, the webpage will store that data. 
 # 5. Appendices 
 ## 5.1 Assumptions and dependencies 
-The company will maintain an up-to-date list of locations accessible through a drop-down selection to avoid invalid inputs when selecting a location.
+* The company will maintain an up-to-date list of locations accessible through a drop-down selection to avoid invalid inputs when selecting a location.
 
-If a location is not yet listed, the user will have the option to choose an "other" category as a temporary hold.
+## Assumptions
+* If a location is not yet listed, the user will have the option to choose an "other" category as a temporary hold.
 
-The user will be prompted to ensure that the entered monetary earnings are their intended value.
+* The user will be prompted to ensure that the entered monetary earnings are their intended value.
 
-For all inputs, there will be a user validation where the user has to confirm the input they are giving. The only acceptable input for monetary earnings will be numbers.
+* For all inputs, there will be a user validation where the user has to confirm the input they are giving. The only acceptable input for monetary earnings will be numbers.
 
-The system will not accept entries that result in overflow, and there should not be an instance where overflow is possible.
+* The system will not accept entries that result in overflow, and there should not be an instance where overflow is possible.
 
-If there is a need for communication, the user will be prompted to reach out to a manager who will reach out to a developer to help solve the problem.
+* If there is a need for communication, the user will be prompted to reach out to a manager who will reach out to a developer to help solve the problem.
 
-The data will be stored in a cloud-based database and, therefore, will not be corrupted by a possible local issue of a damaged server.
+* The data will be stored in a cloud-based database and, therefore, will not be corrupted by a possible local issue of a damaged server.
 
-Error handling will be processed by the development team.
+* Error handling will be processed by the development team.
 
-The acceptable parameters for inputs will be known by the user. If it is the case that they enter invalid input, they will be prompted and told the expected input of the system.
+* The acceptable parameters for inputs will be known by the user. If it is the case that they enter invalid input, they will be prompted and told the expected input of the system.
 
-The inputs (earnings in the form of floating-point numbers) will be stored in the form they were inserted and retrieved as such.
+* The inputs (earnings in the form of floating-point numbers) will be stored in the form they were inserted and retrieved as such.
 
-There is no need for conversion of inputs to outputs, there may be need for summation depending on the filter the user decides upon.
+* The Five Star Valet company is interested in optimizing the performance of its employees by analyzing their earnings data.
+* The software will only track and store earnings data, and will not be used for any other purpose.
+* The software will be accessible through both a mobile and web application, allowing employees to access their earnings data from anywhere.
+* The software will allow employees to sort and filter their earnings data based on different metrics such as location, day of week, or date.*
+* The software will have security measures in place to protect the sensitive earning data of employees.
+* The software will be integrated with a third-party database service, namely Amazon Web Services.
+* The software will be designed to be user-friendly and accessible to employees with limited technical proficiency.
 
-The number of terminals and simultaneous users to be supported are not specified.
+## Dependencies 
 
-The amount and type of information to be handled are not specified.
+* Third-party database provider: The application will store its data within an Amazon Web Services database. Therefore, the proper functioning of the application depends on the reliability and availability of the AWS database services.
 
-The performance requirements in measurable terms are not specified.
+* React and React Native: The specific user interface (UI) will be created using React and React Native. The proper functioning of the UI depends on the proper functioning of these technologies.
 
-The specific contexts of use for usability requirements and objectives for the software system are not specified.
+* Mobile and computer hardware: The hardware being used will either be mobile or computer. The proper functioning of the application depends on the reliability and compatibility of the hardware being used.
 
-The interface descriptions in 9.5.3.3.1 through 9.5.3.3.5 are not provided.
-
-The logical requirements for any information that is to be placed into a database are not specified.
-
-External standards, regulatory requirements, or project limitations that may constrain the system design are not specified.
-
-The required reliability, availability, security, maintainability, and portability attributes of the software product are not specified.
-
-Sample input/output formats, descriptions of cost analysis studies, or results of user studies are not provided.
-change accordingly.  
+* Mobile and web application platforms: The user will interface with the product on either a mobile or web application. For the mobile application, the user will interact with application on either an iPhone (IOS) or Android phone for the mobile application and either a Mac, PC, or Linux machine can be used for the web application. The proper functioning of the application depends on the proper functioning of these platforms.
 ## 5.2 Acronyms and abbreviations
+* API: Application Programming Interface
+* OS: Operating System
+* IOS: iPhone operating system
+* UI: User Interfave
+* USD: United States Dollars
+* HTTPS: Hypertext Transfer Protocol Secure
+* IP: Internet Protocol
