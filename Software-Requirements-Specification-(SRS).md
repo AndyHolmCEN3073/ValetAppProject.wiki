@@ -194,5 +194,44 @@ In order to verify the application many things can be done. In this case, accept
 * Given the webpage will handle earnings data, when there is an input. Then, the webpage will store that data. 
 # 5. Appendices 
 ## 5.1 Assumptions and dependencies 
+The company will maintain an up-to-date list of locations accessible through a drop-down selection to avoid invalid inputs when selecting a location.
+
+If a location is not yet listed, the user will have the option to choose an "other" category as a temporary hold.
+
+The user will be prompted to ensure that the entered monetary earnings are their intended value.
+
+For all inputs, there will be a user validation where the user has to confirm the input they are giving. The only acceptable input for monetary earnings will be numbers.
+
+The system will not accept entries that result in overflow, and there should not be an instance where overflow is possible.
+
+If there is a need for communication, the user will be prompted to reach out to a manager who will reach out to a developer to help solve the problem.
+
+The data will be stored in a cloud-based database and, therefore, will not be corrupted by a possible local issue of a damaged server.
+
+Error handling will be processed by the development team.
+
+The acceptable parameters for inputs will be known by the user. If it is the case that they enter invalid input, they will be prompted and told the expected input of the system.
+
+The inputs (earnings in the form of floating-point numbers) will be stored in the form they were inserted and retrieved as such.
+
+There is no need for conversion of inputs to outputs, there may be need for summation depending on the filter the user decides upon.
+
+The number of terminals and simultaneous users to be supported are not specified.
+
+The amount and type of information to be handled are not specified.
+
+The performance requirements in measurable terms are not specified.
+
+The specific contexts of use for usability requirements and objectives for the software system are not specified.
+
+The interface descriptions in 9.5.3.3.1 through 9.5.3.3.5 are not provided.
+
+The logical requirements for any information that is to be placed into a database are not specified.
+
+External standards, regulatory requirements, or project limitations that may constrain the system design are not specified.
+
+The required reliability, availability, security, maintainability, and portability attributes of the software product are not specified.
+
+Sample input/output formats, descriptions of cost analysis studies, or results of user studies are not provided.
 change accordingly.  
 ## 5.2 Acronyms and abbreviations
