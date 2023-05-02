@@ -147,8 +147,7 @@ The application as a whole will need to handle many users at the same time. The 
 ## 3.3 Usability Requirements 
 
 ## 3.4 Interface requirements 
-Define all inputs into and outputs from the software system. The description should complement the interface descriptions in 9.5.3.3.1 through 9.5.3.3.5, and should not repeat information there. 
-Each interface defined should include the following content: 
+## Interfaces
 * a) Name of item: Smart Phone 
 * b) Description of purpose: To enter earnings data into the application.
 * c) Source of input or destination of output: The source of the input will depend on the earning on any given day.
@@ -172,20 +171,17 @@ The only constraints acting upon the design of the system are those put in place
 ## 3.7 Software system attributes 
 * a) Reliability - In order to ensure reliability within the application, rigorous testing will be done and consistent results will be needed before the product is ready for the user. 
 * b) Availability - To ensure that the product is always available, the data will always be stored externally by a third party provider. If it were the case that the application was to ever be corrupted, this would mean the data itself would remain safe. The webpage would remain up so long as a secure connection was possible. 
-* c) Security - In order maintain a 
-1. ) Utilize certain cryptographic techniques; 
-2. ) Keep specific log or history data sets; 
-3. ) Assign certain functions to different modules; 
-4. ) Restrict communications between some areas of the program; 
-5. ) Check data integrity for critical variables; 
-6. ) Assure data privacy. 
-d. ) Maintainability - Specify attributes of software that relate to the ease of maintenance of the software itself. These may include requirements for certain modularity, interfaces, or complexity limitation. Requirements should not be placed here just because they are thought to be good design practices.  
-* e) Portability - Specify attributes of software that relate to the ease of porting the software to other host machines and/or operating systems, including: 
-1. ) Percentage of elements with host-dependent code; 
-2. ) Percentage of code that is host dependent; 
-3. ) Use of a proven portable language; 
-4) Use of a particular compiler or language subset; 
-5) Use of a particular operating system.  
+* c) Security - In order maintain a secure connection to the data, it will be stored by a third party and any retrieval of the information will take place in a secure way with multiple laters of encryption. A webpage itself will have https level encryption and be secure.  
+1. ) Utilize certain cryptographic techniques: Data Encryption, web page encryption. 
+2. ) Keep specific log or history data sets: logs of all users who access the application. 
+3. ) Restrict communications between some areas of the program: Users will not be allowed to communicate through the system.
+4. ) Check data integrity for critical variables; 
+5. ) Assure data privacy. 
+* d) Maintainability - The application will be maintained in its entirety by the developers who created it. 
+* e) Portability - The system will be easily ported to other systems and much of it will not be constrained by any physical stores of data.
+1. ) Percentage of elements with host-dependent code: 10%
+2. ) Percentage of code that is host dependent: 10%
+
 ## 3.8 Supporting information 
 The SRS should contain additional supporting information including  
 a. ) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys; 
