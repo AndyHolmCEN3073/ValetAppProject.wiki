@@ -190,8 +190,19 @@ c. ) A description of the problems to be solved by the software;
 d. ) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. 
 The SRS should explicitly state whether or not these information items are to be considered part of the requirements.  
 # 4. Verification 
-In order to verify the application many things can be done. In this case, acceptance testing will the most helpful. 
-* Given the webpage will handle earnings data, when there is an input. Then, the webpage will store that data. 
+The verification process will ensure that all requirements are met and that the software performs as intended. The verification process will include a series of tests and validations to ensure that the software is functioning correctly.
+
+## Verification process 
+* The first thing that will be done is to verify that all the requirements are well defined and measurable purpose.
+* Next, testing will need to be done to ensure that the requirements meet the needs that they were set out to. 
+## Acceptance Testing
+* Given the webpage has a login screen, when the user enters their login information, then they will be logged into their account.
+* Given the webpage in prompting the user to enter earnings, when the user does enter earning, the earning will be stored and viewable.
+* Given the webpage is on the earnings view screen, when the user filters for location sort, their top earning locations should display at the top. 
+* Given no account has been created for the user, when an unauthorized user tries to login, they will be denied access. 
+These are a few examples of the acceptance tests that will be executed to ensure that all of the functional requirements that were verified earlier have been implemented and meet the needs of the client.
+
+
 # 5. Appendices 
 ## 5.1 Assumptions and dependencies 
 * The company will maintain an up-to-date list of locations accessible through a drop-down selection to avoid invalid inputs when selecting a location.
