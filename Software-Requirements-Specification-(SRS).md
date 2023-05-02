@@ -190,9 +190,9 @@ c. ) A description of the problems to be solved by the software;
 d. ) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. 
 The SRS should explicitly state whether or not these information items are to be considered part of the requirements.  
 # 4. Verification 
-Provide the verification approaches and methods planned to qualify the software. The information items for verification are recommended to be given in a parallel manner with the information items in subclause 9.5.10 to 9.5.17.  
-(parallel to subsections in Section 3) 
+In order to verify the application many things can be done. In this case, acceptance testing will the most helpful. 
+* Given the webpage will handle earnings data, when there is an input. Then, the webpage will store that data. 
 # 5. Appendices 
 ## 5.1 Assumptions and dependencies 
-List each of the factors that affect the requirements stated in the SRS. These factors are not design constraints on the software but any changes to these factors can affect the requirements in the SRS. For example, an assumption may be that a specific operating system will be available on the hardware designated for the software product. If, in fact, the operating system is not available, the SRS would then have to change accordingly.  
+change accordingly.  
 ## 5.2 Acronyms and abbreviations
