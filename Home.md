@@ -1,3 +1,3 @@
 # Welcome to the ValetAppProject wiki!
 
-Placeholder page for the site.
+This is where much of the documentation for the development of the product can be found. 
